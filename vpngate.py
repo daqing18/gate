@@ -86,7 +86,7 @@ EDGE_HOSTS = [
     for h in os.environ.get(
         "EDGE_HOSTS",
        
-        "183.101.136.209:443#Seattle-85ms-21.35MB/s,115.1.222.80:443#Seoul-98ms-16.20MB/s,140.115.53.51:443#Taipei-191ms-10.79MB/s-Jyun-Kai Hu,47.84.7.207:443#Ashburn-71ms-11.21MB/s-IAD,221.148.219.65:443#Seattle-131ms-12.52MB/s-SEA",
+        "183.101.136.209:443#Seattle-85ms-21.35MB/s,47.84.7.207:443#Ashburn-71ms-11.21MB/s-IAD,47.76.47.182:443#33ms-34.48MB/s-Hong Kong,47.129.4.128:443#68ms-8.88MB/s-Singapore,179.255.114.22:8443#174ms-6.21MB/s-Los Angeles",
     ).split(",")
     if h.strip()
 ]
