@@ -86,13 +86,13 @@ EDGE_HOSTS = [
     for h in os.environ.get(
         "EDGE_HOSTS",
        
-        "time.is,183.101.136.209:443#Seattle-85ms-21.35MB/s,47.84.7.207:443#Ashburn-71ms-11.21MB/s-IAD,47.129.4.128:443#68ms-8.88MB/s-Singapore,179.255.114.22:8443#174ms-6.21MB/s-Los Angeles,",
+        "time.is,179.255.114.22:8443#174ms-6.21MB/s-Los Angeles,",
     ).split(",")
     if h.strip()
 ]
 
 # 优选 API 地址配置 (支持逗号分隔多个，可配置在 GitHub Action Secret / Env 中)
-OPTIMAL_API = os.environ.get("OPTIMAL_API", "https://bestcf.pages.dev/xinyitang3/ipv4.txt")
+OPTIMAL_API = os.environ.get("OPTIMAL_API", "")
 
 NODES_URL = os.environ.get("NODES_URL", "https://daqing18.github.io/gate/nodes.txt")
 
